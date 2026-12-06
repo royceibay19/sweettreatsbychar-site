@@ -17,8 +17,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202612030816">
+  <!-- fonts load without blocking the page: on a slow network the site shows at once in a fallback font -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Karla:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Karla:wght@400;500;700&display=swap"></noscript>
+  <link rel="stylesheet" href="style.css?v=202612061920">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -26,7 +28,7 @@
   <header class="site-header" id="top">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="Sweet Treats by Char, back to top">
-        <img src="assets/img/logo.png" alt="Sweet Treats by Char" width="900" height="377">
+        <img src="assets/img/logo.png" alt="Sweet Treats by Char" width="480" height="201">
       </a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
         <span class="menu-toggle__bars" aria-hidden="true"></span>
@@ -490,7 +492,7 @@
   <footer class="site-footer scallop-top">
     <div class="wrap footer__grid">
       <div class="footer__brand">
-        <img src="assets/img/logo.png" alt="Sweet Treats by Char" width="900" height="377" loading="lazy">
+        <img src="assets/img/logo.png" alt="Sweet Treats by Char" width="480" height="201" loading="lazy">
         <p>Baked with heart, made for your celebration.</p>
       </div>
       <nav class="footer__nav" aria-label="Footer">
@@ -516,7 +518,7 @@
     <img src="" alt="">
   </dialog>
 
-  <script src="bookings.js?v=202612030816"></script>
-  <script src="main.js?v=202612030816"></script>
+  <script src="bookings.js?v=202612061920"></script>
+  <script src="main.js?v=202612061920"></script>
 </body>
 </html>
