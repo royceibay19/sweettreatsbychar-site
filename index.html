@@ -15,12 +15,14 @@
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C8306F'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-style='italic' text-anchor='middle' fill='%23FFF9FA'%3EC%3C/text%3E%3C/svg%3E">
 
+  <!-- start downloading the first-screen photo right away, at the size this screen needs -->
+  <link rel="preload" as="image" href="assets/img/cake-50th-birthday-1000.jpg" imagesrcset="assets/img/cake-50th-birthday-640.jpg 640w, assets/img/cake-50th-birthday-1000.jpg 1000w, assets/img/cake-50th-birthday.jpg 1439w" imagesizes="(max-width: 960px) min(460px, 92vw), 46vw" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- fonts load without blocking the page: on a slow network the site shows at once in a fallback font -->
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Karla:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Karla:wght@400;500;700&display=swap"></noscript>
-  <link rel="stylesheet" href="style.css?v=202612061920">
+  <link rel="stylesheet" href="style.css?v=202612091022">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -61,7 +63,7 @@
         </div>
         <figure class="hero__figure">
           <div class="hero__frame">
-            <img src="assets/img/cake-50th-birthday.jpg" alt="White buttercream cake with a gold drip, pink macarons, flowers and cupcakes, topped with a gold Happy 50th Birthday sign" width="1439" height="1800" fetchpriority="high">
+            <img src="assets/img/cake-50th-birthday-1000.jpg" srcset="assets/img/cake-50th-birthday-640.jpg 640w, assets/img/cake-50th-birthday-1000.jpg 1000w, assets/img/cake-50th-birthday.jpg 1439w" sizes="(max-width: 960px) min(460px, 92vw), 46vw" alt="White buttercream cake with a gold drip, pink macarons, flowers and cupcakes, topped with a gold Happy 50th Birthday sign" width="1439" height="1800" fetchpriority="high" decoding="async">
           </div>
           <div class="hero__badge" aria-hidden="true"><span>Made<br>with love</span></div>
           <figcaption>A 50th birthday cake with matching cupcakes</figcaption>
@@ -515,10 +517,10 @@
 
   <dialog class="lightbox" id="lightbox" aria-label="Cake photo">
     <button class="lightbox__close" type="button" aria-label="Close photo">×</button>
-    <img src="" alt="">
+    <img alt="">
   </dialog>
 
-  <script src="bookings.js?v=202612061920"></script>
-  <script src="main.js?v=202612061920"></script>
+  <script src="bookings.js?v=202612091022"></script>
+  <script src="main.js?v=202612091022"></script>
 </body>
 </html>
